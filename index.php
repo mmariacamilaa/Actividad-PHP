@@ -41,7 +41,7 @@ for ($i = 0; $i < 5; $i++) {
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Dado Póker</title>
+    <title>Dado Poker</title>
     <style>
         body {
             font-family: Arial, sans-serif;
